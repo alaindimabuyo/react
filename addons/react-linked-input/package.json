@@ -5,9 +5,9 @@
   "main": "index.js",
   "scripts": {
     "test": "TEST_ENTRY=./index.js jest",
-    "build:dev": "NODE_ENV=development webpack && TEST_ENTRY=./react-linked-input.js jest",
-    "build:prod": "NODE_ENV=production webpack && NODE_ENV=production TEST_ENTRY=./react-linked-input.min.js jest",
-    "build": "npm run build:dev && npm run build:prod",
+    "build:dev": "node init && NODE_ENV=development webpack && TEST_ENTRY=./react-linked-input.js jest",
+    "build:prod": "node init && NODE_ENV=production webpack && NODE_ENV=production TEST_ENTRY=./react-linked-input.min.js jest",
+    "build": "node init && npm run build:dev && npm run build:prod",
     "prepublish": "npm test && npm run build"
   },
   "repository": {
